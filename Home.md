@@ -12,5 +12,5 @@ Welcome to the Proxmox-Port wiki!
 - [中文 WIKI](https://github.com/jiangcuo/Proxmox-Arm64/wiki/中文WIKI)
 
 - Issues
-  - [Rockchip-device-NOTE!![(https://github.com/jiangcuo/Proxmox-Arm64/wiki/RK3588-NOTE)](https://github.com/jiangcuo/Proxmox-Port/wiki/Rockchip-device-NOTE!!)
+  - [Rockchip-device-NOTE!!](https://github.com/jiangcuo/Proxmox-Arm64/wiki/RK3588-NOTE)](https://github.com/jiangcuo/Proxmox-Port/wiki/Rockchip-device-NOTE!!)
   - [Windows 11 arm64]()
