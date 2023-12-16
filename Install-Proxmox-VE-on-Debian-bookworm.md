@@ -39,7 +39,7 @@ hostname --ip-address
 ### Add the Proxmox VE repository:
 
 ```
-echo "deb https://mirrors.apqa.cn/proxmox/debian/pve bookworm port">/etc/apt/sources.list.d/pveport.list
+echo 'deb [arch=arm64] https://mirrors.apqa.cn/proxmox/debian/pve bookworm port'>/etc/apt/sources.list.d/pveport.list
 ```
 
 Add the Proxmox VE repository key:
