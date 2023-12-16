@@ -1,7 +1,7 @@
 Welcome to the Proxmox-Port wiki!
 
 - Installation
-  - [Install or upgrade from repo ](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-Proxmox-VE-on-Debian-bullseye)
+  - [Install or upgrade from repo ](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-or-upgrade-from-repo)
   - [Install from CD-ROM ](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-from-CD-ROM)
   - [Install from source](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-pve-&-pbs-from-source)
 - Running VM
