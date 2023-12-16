@@ -1,3 +1,3 @@
 - Installation
-  - [Install-Proxmox-VE-on-Debian-bookworm-pve8](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-Proxmox-VE-on-Debian-bookworm)
-  - [Install-Proxmox-VE-on-Debian-bullseye-pve7](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-Proxmox-VE-on-Debian-bullseye)
+  - [Install-Proxmox-VE-on-Debian-bookworm-pve8-(ARM64)](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-Proxmox-VE-on-Debian-bookworm)
+  - [Install-Proxmox-VE-on-Debian-bullseye-pve7-(ARM64)](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-Proxmox-VE-on-Debian-bullseye)
