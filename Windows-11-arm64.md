@@ -19,9 +19,11 @@ scsi1: Nas:iso/tiny11a64r1.iso,media=cdrom,size=4375488K
 scsihw: virtio-scsi-pci
 smbios1: uuid=b0935fcd-6aa8-4f0f-a023-72661c340d18
 sockets: 1
+tpmstate0: ssd:117/vm-117-disk-2.raw,size=4M,version=v2.0
 vga: ramfb
 ```
 
 Note ! We must set ostype=l26 and vga=ramfb
 1. Add 1 scsi-cdrom to boot from win11 iso.
 2. Add 1 sata-cdrom to add virtio-win-drivers,It will help us install scsi driver`(iso/vioscsi/win11/ARM64)` before install win to disk
+3. To bypass check. Use Shift + F10 to call a cmd window, and start regedit. Create an item named LabConfig under HKLM\SYSTEM\Setup. Add two DWORD values named BypassTPMCheck and BypassSecureBootCheck, and set them to 1.
