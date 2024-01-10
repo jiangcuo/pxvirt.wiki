@@ -10,7 +10,7 @@ efidisk0: ssd:117/vm-117-disk-0.qcow2,efitype=4m,pre-enrolled-keys=1,size=64M
 memory: 4096
 meta: creation-qemu=7.0.0,ctime=1662825802
 name: Windows11
-net0: virtio=D6:BA:58:C8:B6:60,bridge=vmbr0,firewall=1
+net0: virtio=D6:BA:58:C8:B6:60,bridge=e1000,firewall=1
 numa: 0
 ostype: l26
 sata0: Nas:iso/virtio-win-0.1.217.iso,media=cdrom,size=519172K
