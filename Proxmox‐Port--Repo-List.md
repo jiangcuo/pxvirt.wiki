@@ -42,7 +42,7 @@ ceph-reef
    ```
 
 
-loong64  sid only
+loong64 & riscv64 sid only
 
    ```bash
    deb https://mirrors.apqa.cn/proxmox/debian/pve sid port
