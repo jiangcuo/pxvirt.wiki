@@ -6,6 +6,7 @@
 
 Proxmox VE for riscv64 is built on the debian sid, but the debian-sid is a rolling release, so if you use the latest debian version, you may have package conflict issues.
 
+download link: https://mirrors.apqa.cn/proxmox/lxcs/proxmox-ve-riscv64-rootfs.tar.gz
 
 ## 2. Copy kernel module
 
