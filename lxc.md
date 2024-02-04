@@ -1,16 +1,16 @@
 # Linux Container
 
-## Download Lxc template
+##  1. Download Lxc template
 
-### proxmox webui
+### 1.1 proxmox webui
 do `pveam update` to fresh lxc template,then you will see arm-lxc on proxmox webui
 
 
-### Proxmox-Port-Repo
+### 1.2 Proxmox-Port-Repo
 
 ```https://mirrors.apqa.cn/proxmox/lxc/```
 
-### jenkins.linuxcontainers.org
+### 1.3 jenkins.linuxcontainers.org
 
 https://jenkins.linuxcontainers.org/view/LXC/job/image-{distribution}/
 
@@ -25,15 +25,13 @@ https://jenkins.linuxcontainers.org/view/LXC/job/image-fedora/
 https://jenkins.linuxcontainers.org/view/LXC/job/image-archlinux/
 ...
 ```
-### mirror.tuna.tsinghua.edu.cn
 
-```https://mirror.tuna.tsinghua.edu.cn/lxc-images/images/```
 
 Download the rootfs.tar.xz and upload to proxmox ve vztmpl dir
 
-## create a lxc vm
+## 2. create a lxc vm
 
-download template
+### 2.1 download template
 
 
 ```
@@ -42,7 +40,7 @@ wget -P /var/lib/vz/template/cache/ \
 https://mirrors.apqa.cn/proxmox/lxc/debian/debian-bullseye-20230903-arm64-rootfs.tar.xz
 ```
 
-create lxc vmid=200
+### 2.2 create lxc vmid=200
 
 ```
 pct create 200 --rootfs local:10 \
