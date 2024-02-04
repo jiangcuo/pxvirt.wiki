@@ -2,3 +2,4 @@
   - [Install-Proxmox-VE-on-Debian-bookworm-pve8-(ARM64)](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-Proxmox-VE-on-Debian-bookworm)
   - [Install-Proxmox-VE-on-Debian-bullseye-pve7-(ARM64)](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-Proxmox-VE-on-Debian-bullseye)
   - [Proxmox-Port Repo](https://github.com/jiangcuo/Proxmox-Port/wiki/Proxmox%E2%80%90Port--Repo-List)
+  - [Riscv64 Setup](https://github.com/jiangcuo/Proxmox-Port/wiki/Riscv64-Setup)
