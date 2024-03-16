@@ -45,7 +45,7 @@ echo 'deb [arch=arm64] https://mirrors.apqa.cn/proxmox/debian/pve bookworm port'
 Add the Proxmox VE repository key:
 
 ```
-curl https://mirrors.apqa.cn/proxmox/debian/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg 
+curl -L https://mirrors.apqa.cn/proxmox/debian/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg 
 ```
 Update your repository and system by running:
 ```
