@@ -34,6 +34,22 @@ Only rockchip kernel can boot on rockchip soc
 
 <img width="632" alt="image" src="https://github.com/jiangcuo/Proxmox-Port/assets/49061187/93a10c4e-caea-4185-9226-5a513d90ea79">
 
-Pinned rockchip kernel.
+Pinned rockchip kernel and we can boot automatic.
+
 `proxmox-boot-tool kernel pin 6.1.43-rockchip`
+
+### kernel update
+
+```
+# find kernel lists
+apt search pve-kernel|grep rockchip
+# install kernel
+apt install pve-kernel-xxxx-rockchip -y
+# copy dtbs
+cp -r /boot/dtbs/{new_kernel}/rockchip/* /boot/efi/dtb/base/
+# pin kernel
+proxmox-boot-tool kernel pin {new_kernel}
+```
+
+
 
