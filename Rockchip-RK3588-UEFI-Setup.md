@@ -4,9 +4,9 @@
 
 https://mirrors.apqa.cn/proxmox/isos/
 
-iso version >= [8.1-3-1_arm64.iso](https://mirrors.apqa.cn/proxmox/isos/proxmox-ve_8.1-3-1_arm64.iso)
+iso version >= [proxmox-ve_8.1-7_arm64.iso](https://mirrors.apqa.cn/proxmox/isos/proxmox-ve_8.1-7_arm64.iso)
 
-`note: by now 2024.4.1. only orangepi support.`
+`note: by now 2024.4.1. only orangepi 5 support.`
 
 ### Bios setting
 
