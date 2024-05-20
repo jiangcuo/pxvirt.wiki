@@ -13,4 +13,5 @@
 - Kunpeng 920 desktop
 - Kunpeng 920 Server
 - Kunpeng 916 Server
+- Ampere 8180
 
