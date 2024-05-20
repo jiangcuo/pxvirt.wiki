@@ -7,6 +7,8 @@
 
 - OrangePI 5/5 plus 
 
+### Broadcom
+- PS225
 
 ## Generic Device
 
