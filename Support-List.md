@@ -5,9 +5,12 @@
 ### OrangePI
 - [OrangePI CM4 (/w Base)](https://github.com/jiangcuo/Proxmox-Port/issues/73)
 
-- OrangePI 5/plus 
+- OrangePI 5/5 plus 
 
 
 ## Generic Device
 
-- Kunpeng 920d
+- Kunpeng 920 desktop
+- Kunpeng 920 Server
+- Kunpeng 916 Server
+
