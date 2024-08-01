@@ -4,6 +4,7 @@ Welcome to the Proxmox-Port wiki!
   - [Install or upgrade from repo ](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-or-upgrade-from-repo)
   - [Install from CD-ROM ](https://github.com/jiangcuo/Proxmox-Port/wiki/Install%E2%80%90from%E2%80%90CD%E2%80%90ROM)
   - [Install from source](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-pve-&-pbs-from-source)
+  - [Build Proxmox VE ISO](https://github.com/jiangcuo/Proxmox-Port/wiki/Build-Proxmox-VE-ISO)
 - Running VM
   - [Qemu VM](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Qemu-VM)
   - [Linux Container](https://github.com/jiangcuo/Proxmox-Port/wiki/lxc)
