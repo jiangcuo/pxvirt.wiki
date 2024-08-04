@@ -4,7 +4,7 @@
 
 ### OVMF or Seabios ?
 
-We recommend configured OVMF for arm64 vm. If you guest can't support uefi boot, pls set args eg. -kernel xxx --append xxx,visit [qemu-pdf](https://qemu.readthedocs.io/_/downloads/en/latest/pdf/) see more
+We recommend configured OVMF for arm64 vm. If you guest can't support uefi boot, pls set args eg. `-kernel xxx --append xxx`, visit [qemu-pdf](https://qemu.readthedocs.io/_/downloads/en/latest/pdf/) see more
 
 Note. 
   - 1. Your ISO images need to support the EFI environment in order to boot. Most common distributions have EFI ISO that supports aarch64.
@@ -13,11 +13,15 @@ Note.
 
 ### Machine type
 
-Default machine type is virt and show asi440fx on web gui.Do not change it and keep verison = latest. You can use command qm set {vmid} --delete machine if you wan't recovery.
+Default machine type is virt and show as i440fx on web gui.Q35 is  not supported
+
+Do not change it and keep verison = latest. 
+
+You can use command `qm set {vmid} --delete machine` if you wan't recovery.
 
 ### SCSI controller
 
-Only support VirtIO SCSI、VirtIO SCSI single、virtio-blk controller. no ide and sata disk support.
+Only support `VirtIO SCSI`、`VirtIO SCSI single`、`virtio-blk` controller.Ide disk is not supported.
 
 We recommend configured virtio-scsi-pci (VirtIO SCSI).VirtIO SCSI single or virtio-blk will take up a lot of pci slots and not perfect in this project
 
@@ -27,7 +31,7 @@ Please use scsi or sata type.
 
 ### CPU type
 
-max or host is recommended, default type is host
+max or host are required , default type is host. These 2 types will use KVM acceleration to get the best performance,The others will use TCG acceleration.
 
 ### Netdev
 
