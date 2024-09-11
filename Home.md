@@ -14,6 +14,8 @@ Welcome to the Proxmox-Port wiki!
 
 - [ZFS](https://github.com/jiangcuo/Proxmox-Port/wiki/ZFS-Installation)
 
+- [Donation](https://github.com/jiangcuo/Proxmox-Port/wiki/Donation-list)
+
 - Issues
   - [Rockchip-device-NOTE](https://github.com/jiangcuo/Proxmox-Port/wiki/Rockchip-device-NOTE)
   - [Windows 11 arm64](https://github.com/jiangcuo/Proxmox-Port/wiki/Windows-11-arm64)
