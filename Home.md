@@ -14,6 +14,8 @@ Welcome to the Proxmox-Port wiki!
 
 - [ZFS](https://github.com/jiangcuo/Proxmox-Port/wiki/ZFS-Installation)
 
+- [CEPH](https://github.com/jiangcuo/Proxmox-Port/wiki/Ceph)
+
 - [Donation](https://github.com/jiangcuo/Proxmox-Port/wiki/Donation-list)
 
 - Issues
