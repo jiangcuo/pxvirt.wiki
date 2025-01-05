@@ -21,5 +21,7 @@
 - Kunpeng 920 Server (I,D,UEFI)
 - Kunpeng 916 Server (I,D,UEFI)
 - Ampere 8180 (I,D,UEFI)
+- Phytium S2500 Server (I,UEFI)
+- Phytium S6000C Server (I,UEFI)
 
 
