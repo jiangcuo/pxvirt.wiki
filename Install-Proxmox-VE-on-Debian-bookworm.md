@@ -2,7 +2,7 @@
 
 ## Install a standard Debian bookworm (arm64)
 
-Install a standard Debian bullseye, for details see [Debian](https://www.debian.org/releases/stable/arm64/index.en.html), and configure a static IP. It is recommended to only install the "standard" package selection, and nothing else, as Proxmox VE brings its own packages for qemu, lxc. A desktop environment is not necessary.
+Install a standard Debian bookworm, for details see [Debian](https://www.debian.org/releases/stable/arm64/index.en.html), and configure a static IP. It is recommended to only install the "standard" package selection, and nothing else, as Proxmox VE brings its own packages for qemu, lxc. A desktop environment is not necessary.
 
 If you are using SBC ,you can install a Armbian Bullseye.
 
