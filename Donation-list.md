@@ -4,6 +4,9 @@ Thanks for supporting this project
   - a 3A6000 motherboard
 - 程序猿(qq2046628900)
   - 500 RMB
+- 德玛西亚
+  - 66 RMB
+
 
 
 
