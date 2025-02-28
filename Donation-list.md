@@ -8,7 +8,8 @@ Thanks for supporting this project
   - 66 RMB
 - Type α(qq1042067182)
   - 100 RMB
-
+- kxxxm (qq 2602249201)
+  - 100 RMB
 
 
 
